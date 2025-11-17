@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sitio Pop art</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html">
+        <img src="assets/images/icono12.png" alt="pop art" class="logo-img" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="sobrenosotros.html">sobre nosotros</a></li>
+          <li><a href="galeria.html">galeria</a></li>
+          <li><a href="historiapopart.html">historia</a></li>
+          <li><a href="exposiciones.html">exposiciones</a></li>
+          <li><a href="catalogo.html">catálogo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="contacto-seccion">
+      <div class="contacto-texto">
+        <h2>Bienvenido al Centro de ayuda de pop art</h2>
+        <p>En qué podemos ayudarte hoy?</p>
+        <form action="enviar.php" method="post" class="contacto-formulario">
+          <label
+            >Nombre
+            <input type="text" name="nombre" required />
+          </label>
+
+          <label
+            >Email
+            <input type="email" name="email" required />
+          </label>
+
+          <label
+            >Comentario
+            <textarea name="comentario" rows="4"></textarea>
+          </label>
+
+          <button type="submit" name="enviar">Enviar</button>
+        </form>
+      </div>
+
+      <div class="contacto-imagen">
+        <img src="assets/images/foto1contacto.png" alt="" />
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 — Sitio web sobre el Pop Art. Trabajo de cursada.</p>
+        <nav class="footer-nav">
+          <a href="historiapopart.html">Historia</a> ·
+          <a href="galeria.html">Galería</a> ·
+          <a href="exposiciones.html">Exposiciones</a> ·
+          <a href="sobrenosotros.html">Sobre nosotros</a> ·
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

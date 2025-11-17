@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sitio Pop art</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html">
+        <img src="assets/images/icono12.png" alt="pop art" class="logo-img" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="contacto.html">contacto</a></li>
+          <li><a href="sobrenosotros.html">sobre nosotros</a></li>
+          <li><a href="historiapopart.html">historia</a></li>
+          <li><a href="exposiciones.html">exposiciones</a></li>
+          <li><a href="catalogo.html">catálogo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Galería Pop Art</h1>
+            <p>
+              Explorá obras y detalles de artistas clave del Pop. Podés filtrar
+              por artista o buscar por texto.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--yellow">
+        <div class="container gallery-controls">
+          <div class="gallery-search">
+            <label for="gallerySearch" class="sr-only">Buscar</label>
+            <input
+              id="gallerySearch"
+              type="search"
+              placeholder="Buscar (ej: marilyn, love, cómic, campbell)"
+            />
+          </div>
+
+          <div class="gallery-filters">
+            <button class="chip is-active" data-filter="all">Todos</button>
+            <button class="chip" data-filter="warhol">Warhol</button>
+            <button class="chip" data-filter="lichtenstein">
+              Lichtenstein
+            </button>
+            <button class="chip" data-filter="hamilton">Hamilton</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div id="galleryGrid" class="gallery-grid">
+            <figure class="gallery-item" data-artist="warhol">
+              <img
+                src="assets/images/marilyn-1140x1135.jpg"
+                alt="Andy Warhol — Marilyn (detalle)"
+                loading="lazy"
+              />
+              <figcaption>Warhol — Marilyn</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="warhol">
+              <img
+                src="assets/images/warhol-campbell-s-soup-cans-exhibition-rome-1024x636.jpg"
+                alt="Andy Warhol — Campbell’s Soup (variante)"
+                loading="lazy"
+              />
+              <figcaption>Warhol — Campbell’s Soup</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="warhol">
+              <img
+                src="assets/images/banana.jpg"
+                alt="Andy Warhol — Banana"
+                loading="lazy"
+              />
+              <figcaption>Warhol — Banana</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="lichtenstein">
+              <img
+                src="assets/images/flower warhol.jpg"
+                alt="Warhol — Flowers"
+                loading="lazy"
+              />
+              <figcaption>Warhol — Flowers</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="lichtenstein">
+              <img
+                src="assets/images/za dowing gril.jpg"
+                alt="Roy Lichtenstein — Drowning Girl (detalle)"
+                loading="lazy"
+              />
+              <figcaption>Lichtenstein — Drowning Girl</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="lichtenstein">
+              <img
+                src="assets/images/foto lichentein.jpg"
+                alt="Roy Lichtenstein — Girl with Hair Ribbon"
+                loading="lazy"
+              />
+              <figcaption>Lichtenstein — Girl with Hair Ribbon</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="hamilton">
+              <img
+                src="assets/images/whaam.jpg"
+                alt="Roy Lichtenstein — Whaam!"
+                loading="lazy"
+              />
+              <figcaption>Lichtenstein — Whaam!</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="hamilton">
+              <img
+                src="assets/images/Lichtenstein-hopeless.jpg"
+                alt="Richard Hamilton — hoopless"
+                loading="lazy"
+              />
+              <figcaption>Richard Hamilton — hoopless</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="hamilton">
+              <img
+                src="assets/images/z interior 1 dev.jpg"
+                alt="Richard Hamilton — interioir I"
+                loading="lazy"
+              />
+              <figcaption>Richard Hamilton — interior I</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="indiana">
+              <img
+                src="assets/images/zzza interior-ii-1964.jpg"
+                alt="Richard Hamilton — interior II"
+                loading="lazy"
+              />
+              <figcaption>Richard Hamilton — interior II</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="indiana">
+              <img
+                src="assets/images/z foto cara.jpg"
+                alt="Richard Hamilton — Fashion-plate"
+                loading="lazy"
+              />
+              <figcaption>Richard Hamilton — Fashion-plate</figcaption>
+            </figure>
+
+            <figure class="gallery-item" data-artist="indiana">
+              <img
+                src="assets/images/ad.jpg"
+                alt="Richard Hamilton — Swingeing London 67"
+                loading="lazy"
+              />
+              <figcaption>Richard Hamilton — Swingeing London 67</figcaption>
+            </figure>
+          </div>
+
+          <p id="galleryEmpty" class="gallery-empty" hidden>
+            No se encontraron resultados.
+          </p>
+        </div>
+      </section>
+
+      <div id="gLightbox" class="gmodal" aria-hidden="true" hidden>
+        <button class="gclose" aria-label="Cerrar">x</button>
+        <button class="garrow garrow--prev" aria-label="Anterior">←</button>
+        <figure class="gcontent">
+          <img id="gImg" src=" " alt="" />
+          <figcaption id="gCaption"></figcaption>
+        </figure>
+        <button class="garrow garrow--next" aria-label="Siguiente">→</button>
+        <div class="goverlay" data-close></div>
+      </div>
+    </main>
+
+    <script src="gallery.js"></script>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 — Sitio web sobre el Pop Art. Trabajo de cursada.</p>
+        <nav class="footer-nav">
+          <a href="historiapopart.html">Historia</a> ·
+          <a href="galeria.html">Galería</a> ·
+          <a href="exposiciones.html">Exposiciones</a> ·
+          <a href="sobrenosotros.html">Sobre nosotros</a> ·
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

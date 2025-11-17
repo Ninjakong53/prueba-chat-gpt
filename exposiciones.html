@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sitio Pop art</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html">
+        <img src="assets/images/icono12.png" alt="pop art" class="logo-img" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="contacto.html">contacto</a></li>
+          <li><a href="sobrenosotros.html">sobre nosotros</a></li>
+          <li><a href="galeria.html">galeria</a></li>
+          <li><a href="historiapopart.html">historia</a></li>
+          <li><a href="exposiciones.html">exposiciones</a></li>
+          <li><a href="catalogo.html">catálogo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- Hero simple -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Exposiciones</h1>
+            <p>
+              Explorá las muestras más importantes del Pop Art y enterate de las
+              próximas fechas.
+            </p>
+          </div>
+          <div class="hero-media">
+            <img
+              src="assets/images/imagenpoparthome.png"
+              alt="Banner Pop Art"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Próximas exposiciones -->
+      <section class="section section--yellow">
+        <div class="container">
+          <h2 class="section-title">Próximas exposiciones</h2>
+
+          <!-- Si son 3 o más, usá cards-3; si son 2, podés usar cards-2 -->
+          <div class="cards-list">
+            <article class="card card--row">
+              <div class="card-media">
+                <img
+                  src="assets/images/exposicon andny warhol.jpg"
+                  alt="Warhol: Icons & Multiples"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Warhol: Vanitas</h3>
+                <p class="expo-meta">
+                  <span class="badge">Nueva York</span> · 10 Oct 2025 — 9 Mar
+                  2026
+                </p>
+                <p>
+                  Vanitas explora la naturaleza efímera de la vida vista a
+                  través de los ojos de uno de los artistas más emblemáticos del
+                  siglo XX.
+                </p>
+                <a href="#modal-warhol" class="btn btn--small">Ver detalles</a>
+              </div>
+            </article>
+
+            <article class="card card--row">
+              <div class="card-media">
+                <img
+                  src="assets/images/Keith_Haring_Studio_Smile_MMA_0.png"
+                  alt="Keith Haring: Radiant Vision"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Keith Haring: Radiant Vision</h3>
+                <p class="expo-meta">
+                  <span class="badge">Londres</span> · 27 Sep 2025 - 15 Feb 2026
+                </p>
+                <p>
+                  La exposición reúne más de 130 obras que muestran la energía
+                  vibrante de Keith Haring, incluyendo pósters, serigrafías,
+                  litografías y murales portátiles.
+                </p>
+                <a href="#modal-lichtenstein" class="btn btn--small"
+                  >Ver detalles</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exposiciones históricas / importantes -->
+      <section class="section section--black">
+        <div class="container">
+          <h2 class="section-title">Exposiciones históricas</h2>
+
+          <!-- Podés usar grilla de cards o una “timeline” sencilla -->
+          <div class="cards-3">
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="assets/images/fotoexpo 2.5.avif"
+                  alt="International Pop"
+                />
+              </div>
+              <div class="card-body">
+                <h3>This is Tomorrow</h3>
+                <p class="expo-meta">
+                  <span class="badge">1956</span> · Whitechapel Gallery, Londres
+                </p>
+                <p>
+                  Exposición fundacional del Pop Art británico organizada por el
+                  Independent Group. Incluyó el collage icónico de Richard
+                  Hamilton y marcó el inicio del movimiento.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="assets/images/imagen expo supermercado.webp"
+                  alt="The World Goes Pop (Tate Modern)"
+                />
+              </div>
+              <div class="card-body">
+                <h3>The American Supermarket</h3>
+                <p class="expo-meta">
+                  <span class="badge">1964</span> · Bianchini Gallery, Nueva
+                  York
+                </p>
+                <p>
+                  Transformó la galería en un supermercado real, con obras de
+                  Warhol, Lichtenstein y Oldenburg. Un manifiesto artístico
+                  sobre el consumismo y la cultura de masas.
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="assets/images/78060406007-burton-morris-art-exhibition-13663.webp"
+                  alt="Lichtenstein Retrospective"
+                />
+              </div>
+              <div class="card-body">
+                <h3>The Art of Friends</h3>
+                <p class="expo-meta">
+                  <span class="badge">2019</span> · Taglialatella Galleries,
+                  Nueva York
+                </p>
+                <p>
+                  Exposición dedicada al artista pop Burton Morris, famoso por
+                  sus obras presentes en la serie Friends. Reunió pinturas e
+                  impresiones icónicas como el sofá de Central Perk y tazas de
+                  café, celebrando la conexión entre arte pop y cultura
+                  televisiva.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <ul class="timeline">
+            <li>
+              <strong>1956</strong> · Exposición pionera que marcó el inicio del
+              Pop Art británico con el collage icónico de Richard Hamilton.
+            </li>
+            <li>
+              <strong>1964</strong> · The American Supermarket, Paul Bianchini
+              Gallery (Nueva York). Galería transformada en un supermercado real
+              con obras de Warhol, Lichtenstein, Oldenburg y otros.
+            </li>
+            <li>
+              <strong>2019</strong> · Exhibición individual inspirada en las
+              obras de Morris que se vieron en el set de Friends,
+              particularmente en la cafetería Central Perk.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <div id="modal-warhol" class="lightbox" aria-hidden="true">
+        <a href="#" class="lightbox__overlay" aria-label="Cerrar"></a>
+        <div
+          class="lightbox__dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="lb-title-warhol"
+        >
+          <a href="#" class="lightbox__close" aria-label="Cerrar">&times;</a>
+          <h3 id="lb-title-warhol" class="lightbox__title">
+            Warhol — Información
+          </h3>
+          <img
+            src="assets/images/carta expo andy .jpg"
+            alt="Detalles de la exposición Warhol"
+          />
+        </div>
+      </div>
+
+      <!-- Modal 2 — Lichtenstein (MOVER AQUÍ, FUERA DEL ANTERIOR) -->
+      <div id="modal-lichtenstein" class="lightbox" aria-hidden="true">
+        <a href="#" class="lightbox__overlay" aria-label="Cerrar"></a>
+        <div
+          class="lightbox__dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="lb-title-lichtenstein"
+        >
+          <a href="#" class="lightbox__close" aria-label="Cerrar">&times;</a>
+          <h3 id="lb-title-lichtenstein" class="lightbox__title">
+            Keith Haring: Radiant Vision
+          </h3>
+          <img
+            src="assets/images/carta expo 2.jpg"
+            alt="Detalles de la exposición Keith Haring"
+          />
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 — Sitio web sobre el Pop Art. Trabajo de cursada.</p>
+        <nav class="footer-nav">
+          <a href="historiapopart.html">Historia</a> ·
+          <a href="galeria.html">Galería</a> ·
+          <a href="exposiciones.html">Exposiciones</a> ·
+          <a href="sobrenosotros.html">Sobre nosotros</a> ·
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

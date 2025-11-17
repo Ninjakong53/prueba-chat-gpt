@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sitio Pop art</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Oswald:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html">
+        <img src="assets/images/icono12.png" alt="pop art" class="logo-img" />
+      </a>
+      <nav>
+        <ul>
+          <li><a href="contacto.html">contacto</a></li>
+          <li><a href="galeria.html">galeria</a></li>
+          <li><a href="sobrenosotros.html">sobre nosotros</a></li>
+          <li><a href="historiapopart.html">historia</a></li>
+          <li><a href="exposiciones.html">exposiciones</a></li>
+          <li><a href="catalogo.html">catálogo</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="buscador">
+      <form action="resultados_buscar.php" method="post">
+        <label for="buscar"></label>
+        <input
+          type="search"
+          id="buscar"
+          name="buscar"
+          placeholder="Buscar..."
+        />
+        <input type="submit" value="Buscar" />
+      </form>
+    </section>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>DESCUBRÍ EL POP ART</h1>
+          <p>
+            Explorá el movimiento que convirtió la cultura popular en arte.
+            Colores vibrantes, repetición e iconicidad.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="galeria.html">Ver obras</a>
+            <a class="btn" href="historiapopart.html">Ver historia</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- Cambiá la imagen por tu banner horizontal -->
+          <img src="assets/images/marilyn-1140x1135.jpg" alt="Banner Pop Art" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TRES BLOQUES (Qué es / Artistas / Exposiciones) -->
+    <section id="secciones" class="section section--dots">
+      <div class="container">
+        <h2 class="section-title">Secciones</h2>
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-img">
+              <img src="./assets/images/imagenpoparthome.png" alt="" />
+            </div>
+            <div class="card-body">
+              <h3>¿Qué es el Pop Art?</h3>
+              <p>Resumen rápido del movimiento y sus rasgos.</p>
+              <a class="link" href="historiapopart.html">Leer más</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img src="./assets/images/imagen artistas.jpg" alt="" />
+            </div>
+            <div class="card-body">
+              <h3>Artistas</h3>
+              <p>Warhol, Lichtenstein, Hamilton y más.</p>
+              <a class="link" href="galeria.html">Ver artistas</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img src="./assets/images/nuevaexpo.jpg" alt="" />
+            </div>
+            <div class="card-body">
+              <h3>Exposiciones</h3>
+              <p>Clásicas y actuales en el mundo.</p>
+              <a class="link" href="exposiciones.html">Ver exposiciones</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DESTACADA (3) -->
+    <section id="galeria-destacada" class="section section--black">
+      <div class="container">
+        <h2 class="section-title">Galería destacada</h2>
+        <div class="grid-gallery">
+          <article class="card">
+            <a href="galeria.html">
+              <div class="card-img">
+                <img
+                  src="./assets/images/flower warhol.jpg"
+                  alt="Flowers — Andy Warhol"
+                />
+              </div>
+              <div class="card-body">Flowers — Andy Warhol</div>
+            </a>
+          </article>
+          <article class="card">
+            <a href="galeria.html">
+              <div class="card-img">
+                <img
+                  src="./assets/images/whaam home.jpg"
+                  alt="Whaam! — Lichtenstein"
+                />
+              </div>
+              <div class="card-body">Whaam! — Lichtenstein</div>
+            </a>
+          </article>
+          <article class="card">
+            <a href="galeria.html">
+              <div class="card-img">
+                <img
+                  src="assets/images/z interior 1 dev.jpg"
+                  alt="LOVE — Indiana"
+                />
+              </div>
+              <div class="card-body">INTERIOR I — Hamilton</div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- expo (3) -->
+    <section id="proximas-exposiciones" class="section section--yellow">
+      <div class="container">
+        <h2 class="section-title">Proximas exposiciones</h2>
+        <div class="cards-2">
+          <article class="card">
+            <a href="exposiciones.html">
+              <div class="card-img">
+                <img src="assets/images/exopisiones warhol.webp" alt="" />
+              </div>
+              <div class="card-body">
+                Museo Andy Warhol - 10 de octubre de 2025 al 9 de marzo de 2026.
+              </div>
+            </a>
+          </article>
+          <article class="card">
+            <a href="exposiciones.html">
+              <div class="card-img">
+                <img src="assets/images/2nda.jpg" alt="" />
+              </div>
+              <div class="card-body">
+                Columbia Museum of Art - 27 de septiembre de 2025 al 15 de
+                febrero de 2026
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 — Sitio web sobre el Pop Art. Trabajo de cursada.</p>
+        <nav class="footer-nav">
+          <a href="historiapopart.html">Historia</a> ·
+          <a href="galeria.html">Galería</a> ·
+          <a href="exposiciones.html">Exposiciones</a> ·
+          <a href="sobrenosotros.html">Sobre nosotros</a> ·
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
